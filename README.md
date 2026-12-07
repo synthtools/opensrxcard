@@ -1,4 +1,8 @@
 # opensrxcard
+> [!CAUTION]
+> ## ⚠️  *This repo is not maintained any more. Check https://github.com/rperdriau/opensrxcard for a more up-to-date fork*
+
+
 opensrxcard is an open source SRX card project that consists of 
 - An SRX card that can be used in Roland devices like the Fantom X/XR (other 5V devices like XV5080/XV3080 etc. in the future)
 - An Arudino Due based programmer that allows to dump, program and erase SRX cards.
